@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-size-base: 16px;
+  --font-family-base: system-ui, -apple-system, sans-serif;
+  --letter-spacing-base: 0;
+  --button-size-base: 44px;
+  --contrast-base: 1;
+}
+
+/* Dyslexic-friendly font options */
+.font-opendyslexic {
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+  letter-spacing: 0.05em;
+}
+
+.font-arial {
+  font-family: Arial, sans-serif;
+}
+
+.font-times {
+  font-family: "Times New Roman", serif;
+}
+
+/* High contrast mode */
+.high-contrast {
+  filter: contrast(1.5) brightness(1.1);
+}
+
+.very-high-contrast {
+  filter: contrast(2) brightness(1.2);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
